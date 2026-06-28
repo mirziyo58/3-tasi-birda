@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamePortal - Sahifa 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎮 GameZone</div>
+        <div class="nav-links">
+            <a href="index.html">Mantiqiy</a>
+            <a href="page2.html">Tezkor</a>
+            <a href="page3.html" class="active">Chaqqonlik</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn">🌙 Dark</button>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Chaqqonlik va Tasodif</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>8. Tezkor Matn Terish</h2>
+                <div class="game-area">
+                    <p>Ushbu so'zni yozing: <span id="target-word" style="font-weight:bold; color:var(--accent);"></span></p>
+                    <input type="text" id="word-in" class="game-input" oninput="checkWord()" placeholder="Yozishni boshlang">
+                    <p id="word-res"></p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>9. Reaksiya Tezligi Testi</h2>
+                <div class="game-area">
+                    <div id="react-box" class="react-zone" onclick="triggerClick()">Boshlash</div>
+                    <button class="game-btn" onclick="startReaction()">Tayyorlanish</button>
+                    <p id="react-res"></p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>10. Tanga Tashlash (Omad)</h2>
+                <div class="game-area">
+                    <p id="coin-res">Omadingizni sinab ko'ring</p>
+                    <button class="game-btn" onclick="flipCoin()">Tangani tashlash 🪙</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

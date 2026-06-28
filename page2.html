@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamePortal - Sahifa 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎮 GameZone</div>
+        <div class="nav-links">
+            <a href="index.html">Mantiqiy</a>
+            <a href="page2.html" class="active">Tezkor</a>
+            <a href="page3.html">Chaqqonlik</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn">🌙 Dark</button>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Tezkorlik va Ranglar O'yini</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>5. Tezkor Clicker</h2>
+                <div class="game-area">
+                    <p>Bosishlar soni: <span id="click-count" style="font-weight:bold; font-size:1.5rem;">0</span></p>
+                    <button class="game-btn" style="padding:25px;" onclick="doClick()">BOSING!</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>6. Ko'paytirish Viktorinasi</h2>
+                <div class="game-area">
+                    <p id="math-q" style="font-size:1.3rem; font-weight:bold;"></p>
+                    <input type="number" id="math-in" class="game-input" placeholder="Javobingiz">
+                    <button class="game-btn" onclick="checkMath()">Yuborish</button>
+                    <p id="math-res"></p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>7. RGB Rangini Top</h2>
+                <div class="game-area">
+                    <div id="color-box" class="color-box"></div>
+                    <p id="color-res">Qaysi kod yuqoridagi rangga mos?</p>
+                    <button id="c-btn1" class="game-btn" style="font-size:0.8rem; width:90%;"></button>
+                    <button id="c-btn2" class="game-btn" style="font-size:0.8rem; width:90%;"></button>
+                    <button id="c-btn3" class="game-btn" style="font-size:0.8rem; width:90%;"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamePortal - Sahifa 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🎮 GameZone</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Mantiqiy</a>
+            <a href="page2.html">Tezkor</a>
+            <a href="page3.html">Chaqqonlik</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn">🌙 Dark</button>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Mantiqiy va Strategik O'yinlar</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>1. Tic-Tac-Toe (X/O)</h2>
+                <div class="game-area">
+                    <p id="ttt-status">Navbat: X</p>
+                    <div class="ttt-grid">
+                        <div class="ttt-cell" onclick="makeTTTMove(0)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(1)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(2)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(3)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(4)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(5)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(6)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(7)"></div>
+                        <div class="ttt-cell" onclick="makeTTTMove(8)"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>2. Mini Xotira O'yini</h2>
+                <div class="game-area">
+                    <p>Meva juftlarini toping</p>
+                    <div id="mem-grid" class="mem-grid"></div>
+                    <button class="game-btn" onclick="initMemory()">Qayta boshlash</button>
+                </div>
+            </div>
+            <div class="card">
+                <h2>3. Tosh, Qaychi, Qog'oz</h2>
+                <div class="game-area">
+                    <p id="rps-res">Tanlovingizni qiling:</p>
+                    <div style="display:flex; gap:10px;">
+                        <button class="game-btn" onclick="playRPS('tosh')">✊</button>
+                        <button class="game-btn" onclick="playRPS('qaychi')">✌️</button>
+                        <button class="game-btn" onclick="playRPS('qogoz')">✋</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>4. Sonni Top (1-20)</h2>
+                <div class="game-area">
+                    <p id="guess-res">o'ylagan sonni toping</p>
+                    <input type="number" id="guess-in" class="game-input" placeholder="Son kiriting">
+                    <button class="game-btn" onclick="guessNum()">Tekshirish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
